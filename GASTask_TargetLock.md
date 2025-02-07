@@ -6,7 +6,7 @@ USTRUCT Specifier: <a href="https://benui.ca/unreal/uclass/#blueprinttype">Bluep
 
 This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock to have the same data to work with. Changing this struct will therefore add the changes to both the ability and the task.
 
-## Member
+## Public Member
 
 <table>
   <tr>
@@ -101,6 +101,8 @@ This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock t
 
 # UGASTask_TargetLock
 
-
-
-<a href=""></a>
+Inherits: <a href="https://github.com/Nyntex/GAS-TargetLocking-Plugin/wiki/GASTask_EndingAbilityTask">UGASTask_EndingAbilityTask</a><br>
+UCLASS Specifier: 
+<a href="https://benui.ca/unreal/uclass/#blueprintable">Blueprintable</a>, 
+<a href="https://benui.ca/unreal/uclass/#blueprinttype">BlueprintType</a>, 
+<a href="https://benui.ca/unreal/uproperty/#category">Category</a>="GAS|Tasks"
