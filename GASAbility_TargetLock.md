@@ -1,4 +1,4 @@
-# <a href="https://github.com/Nyntex/GAS-TargetLocking-Plugin/blob/main/Plugins/TargetLock/Source/TargetLock/GAS/Abilities/GASAbility_TargetLock.h">GASAbility_TargetLock</a>
+# <a href="https://github.com/Nyntex/GAS-TargetLocking-Plugin/blob/main/Plugins/TargetLock/Source/TargetLock/GAS/Abilities/GASAbility_TargetLock.h">Source</a>
 
 This ability lets the given camera be rotated smoothly towards a target that gets chosen by the ability. <br>This ability is nothing more than a runner for the task. However, I wanted to encapsulate it in an Ability to use the task like any other ability.
 
