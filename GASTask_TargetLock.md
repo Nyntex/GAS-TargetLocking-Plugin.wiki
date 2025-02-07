@@ -8,7 +8,7 @@ This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock t
 
 <table>
   <tr>
-    <th>Publicity</th>
+    <th width=5%>Publicity</th>
     <th>Type</th>
     <th width=10%>Identifier</th>
     <th>UPROPERTY</th>
