@@ -13,7 +13,7 @@ This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock t
     <th width=10%>Identifier</th>
     <th>UPROPERTY</th>
     <th>Initializer</th>
-    <th>Description</th>
+    <th width=30%>Description</th>
   </tr>
   <tr>
     <td>Public</td>
