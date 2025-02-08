@@ -21,11 +21,11 @@ Since this is a latent action I require this static function to run it. This cla
     <td>LatentTargetLock</td>
     <td><a href="">BlueprintCallable</a>,<br>
 <a href="">meta</a>,<br>
-<a href="">WorldContext</a>="WorldContext",<br> 
+<a href="">WorldContext</a>= "WorldContext",<br> 
 <a href="">Latent</a>,<br>
-<a href="">LatentInfo</a>="LatentInfo",<br>
-<a href="">ExpandEnumAsExecs</a>="InputPins,OutputPins",<br>
-<a href="">Category</a>="Latent | TargetLock"</td>
+<a href="">LatentInfo</a>= "LatentInfo",<br>
+<a href="">ExpandEnumAsExecs</a>= "InputPins,OutputPins",<br>
+<a href="">Category</a>= "Latent | TargetLock"</td>
     <td><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/CoreUObject/UObject/UObject?application_version=5.5">UObject</a>* WorldContext,<br>
 <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Engine/Engine/FLatentActionInfo?application_version=5.5">FLatentActionInfo</a> LatentInfo,<br>
 ETargetLockInputPins InputPins,<br>
