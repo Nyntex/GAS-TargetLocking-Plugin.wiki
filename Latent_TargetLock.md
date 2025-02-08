@@ -44,9 +44,8 @@ bool ContinuousLineOfSightCheck = false</td>
   </tr>
 </table>
 
-
 ## FLatentTargetLock
 
 Inherits: <a href="">FPendingLatentAction</a>
 
-This is the actual latent action handling camera rotation
+This is the actual latent action handling camera rotation.
