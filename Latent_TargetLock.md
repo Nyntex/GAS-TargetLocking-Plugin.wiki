@@ -12,9 +12,9 @@ Since this is a latent action I require this static function to run it. This cla
   <tr>
     <th>Type</th>
     <th>Identifier</th>
-    <th width=300>UFUNCTION</th>
-    <th width=400>Parameter</th>
-    <th witdh=10%>Description</th>
+    <th>UFUNCTION</th>
+    <th>Parameter</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td>static void</td>
