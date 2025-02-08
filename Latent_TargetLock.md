@@ -14,7 +14,6 @@ Since this is a latent action I require this static function to run it. This cla
     <th>Identifier</th>
     <th>UFUNCTION</th>
     <th>Parameter</th>
-    <th>Description</th>
   </tr>
   <tr>
     <td>static void</td>
@@ -40,7 +39,6 @@ float HardRotateSpeedMultiplier = 10,<br>
 float MaxDistanceToStartTargetLock = 1500</a>,<br>
 bool DoLineOfSightCheck = false,<br>
 bool ContinuousLineOfSightCheck = false</td>
-    <td>This sets up the FLatentTargetLock and registers it to the LatentActionManager, or cancels it if it's meant to be canceled.</td>
   </tr>
 </table>
 
