@@ -12,8 +12,8 @@ Since this is a latent action I require this static function to run it. This cla
   <tr>
     <th>Type</th>
     <th>Identifier</th>
-    <th width=10%>UFUNCTION</th>
-    <th width=50%>Parameter</th>
+    <th width=300>UFUNCTION</th>
+    <th width=400>Parameter</th>
     <th witdh=10%>Description</th>
   </tr>
   <tr>
