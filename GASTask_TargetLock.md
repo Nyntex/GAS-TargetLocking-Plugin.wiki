@@ -10,15 +10,13 @@ This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock t
 
 <table>
   <tr>
-    <th>Type</th>
     <th>Identifier</th>
     <th>UPROPERTY</th>
     <th>Initializer</th>
     <th>Description</th>
   </tr>
   <tr>
-    <td>float</td>
-    <td>MaxAngleToTarget</td>
+    <td>float MaxAngleToTarget</td>
     <td><a href="https://benui.ca/unreal/uproperty/#editanywhere">EditAnywhere</a>,<br>
 <a href="https://benui.ca/unreal/uproperty/#blueprintreadwrite">BlueprintReadWrite</a>,<br>
 <a href="https://benui.ca/unreal/uenum-umeta/">meta</a>=(<a href="https://benui.ca/unreal/uproperty/#units">Units</a>="Deg")</td>
@@ -26,8 +24,7 @@ This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock t
     <td>Angle in Degrees. The angle the rotation should not overstep</td>
   </tr>
   <tr>
-    <td>float</td>
-    <td>AngleToStartLerp</td>
+    <td>float AngleToStartLerp</td>
     <td><a href="https://benui.ca/unreal/uproperty/#editanywhere">EditAnywhere</a>,<br>
 <a href="https://benui.ca/unreal/uproperty/#blueprintreadwrite">BlueprintReadWrite</a>,<br>
 <a href="https://benui.ca/unreal/uenum-umeta/">meta</a>=(<a href="https://benui.ca/unreal/uproperty/#units">Units</a>="Deg")</a></td>
@@ -35,8 +32,7 @@ This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock t
     <td>The angle at which the camera will start to rotate back towards the target.</td>
   </tr>
   <tr>
-    <td>float</td>
-    <td>RotateSpeed</td>
+    <td>float RotateSpeed</td>
     <td><a href="https://benui.ca/unreal/uproperty/#editanywhere">EditAnywhere</a>,<br>
 <a href="https://benui.ca/unreal/uproperty/#blueprintreadwrite">BlueprintReadWrite</a></td>
     <td>4</td>
@@ -45,8 +41,7 @@ This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock t
 	that gets added to the pitch/yaw </td>
   </tr>
   <tr>
-    <td>float</td>
-    <td>HardRotateSpeedMultiplier</td>
+    <td>float HardRotateSpeedMultiplier</td>
     <td><a href="https://benui.ca/unreal/uproperty/#editanywhere">EditAnywhere</a>,<br>
 <a href="https://benui.ca/unreal/uproperty/#blueprintreadwrite">BlueprintReadWrite</a></td>
     <td>10</td>
@@ -55,8 +50,7 @@ This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock t
 	that gets added to the pitch/yaw</td>
   </tr>
   <tr>
-    <td>float</td>
-    <td>MaxDistanceToStartTargetLock</td>
+    <td>float MaxDistanceToStartTargetLock</td>
     <td><a href="https://benui.ca/unreal/uproperty/#editanywhere">EditAnywhere</a>,<br>
 <a href="https://benui.ca/unreal/uproperty/#blueprintreadwrite">BlueprintReadWrite</a>,<br>
 <a href="https://benui.ca/unreal/uenum-umeta/">meta</a>=(<a href="https://benui.ca/unreal/uproperty/#units">Units</a>="cm")</td>
@@ -65,32 +59,28 @@ This struct is used for the UGASAbility_TargetLock and the UGASTask_TargetLock t
 	This is measured in unreal units / cm.</td>
   </tr>
   <tr>
-    <td>bool</td>
-    <td>DoLineOfSightCheck</td>
+    <td>bool DoLineOfSightCheck</td>
     <td><a href="https://benui.ca/unreal/uproperty/#editanywhere">EditAnywhere</a>,<br>
 <a href="https://benui.ca/unreal/uproperty/#blueprintreadwrite">BlueprintReadWrite</a></td>
     <td>false</td>
     <td>Should we do a LineOfSight Check when we find our target for the first time?</td>
   </tr>
   <tr>
-    <td>bool</td>
-    <td>ContinuousLineOfSightCheck</td>
+    <td>bool ContinuousLineOfSightCheck</td>
     <td><a href="https://benui.ca/unreal/uproperty/#editanywhere">EditAnywhere</a>,<br>
 <a href="https://benui.ca/unreal/uproperty/#blueprintreadwrite">BlueprintReadWrite</a></td>
     <td>false</td>
     <td>Should we continuously check if the target is still in Line of Sight?</td>
   </tr>
   <tr>
-    <td>TArray< TSubclassOf< AActor>></td>
-    <td>LockableClasses</td>
+    <td>TArray< TSubclassOf< AActor>> LockableClasses</td>
     <td><a href="https://benui.ca/unreal/uproperty/#editanywhere">EditAnywhere</a>,<br>
 <a href="https://benui.ca/unreal/uproperty/#blueprintreadwrite">BlueprintReadWrite</a></td>
     <td></td>
     <td>The classes that are allowed to be locked onto.</td>
   </tr>
   <tr>
-    <td>TSubclassOf< AActor>></td>
-    <td>TargetLockVisualizeActorClass</td>
+    <td>TSubclassOf< AActor>> TargetLockVisualizeActorClass</td>
     <td><a href="https://benui.ca/unreal/uproperty/#editanywhere">EditAnywhere</a>,<br>
 <a href="https://benui.ca/unreal/uproperty/#blueprintreadwrite">BlueprintReadWrite</a></td>
     <td></td>
@@ -106,3 +96,97 @@ UCLASS Specifier:
 <a href="https://benui.ca/unreal/uclass/#blueprintable">Blueprintable</a>, 
 <a href="https://benui.ca/unreal/uclass/#blueprinttype">BlueprintType</a>, 
 <a href="https://benui.ca/unreal/uproperty/#category">Category</a>="GAS|Tasks"
+
+This is the Gameplay Ability Task that is being run by <a href="https://github.com/Nyntex/GAS-TargetLocking-Plugin/wiki/GASAbility_TargetLock">GASAbility_TargetLock</a>
+
+## Members
+
+<table>
+  <tr>
+    <th>Type</th>
+    <th>Identifier</th>
+    <th>UPROPERTY</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Core/Delegates/TObjectPtr?application_version=5.5">TObjectPtr</a>< 
+<a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Engine/Camera/UCameraComponent?application_version=5.5">UCameraComponent</a>></td>
+    <td>CameraComponent</td>
+    <td><a href="">BlueprintReadOnly</a>,<br> 
+<a href="">meta</a>=(
+<a href="">ExposeOnSpawn</a>="true"),<br> 
+<a href="">Category</a> = "GAS | Target Locking Task"</td>
+    <td>The camera that gets rotated towards the "CameraLockTarget"</td>
+  </tr>
+  <tr>
+    <td><a href="">FStruct_TargetLockData</a></td>
+    <td>Configuration</td>
+    <td><a href="">EditAnywhere</a>,<br> 
+<a href="">BlueprintReadWrite</a>,<br> 
+<a href="">Category</a> = "GAS | Target Locking Task"</td>
+    <td>The config of the task. This has all information and is created by abilities and used as simple way to transfer the information.</td>
+  </tr>
+  <tr>
+    <td><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Core/Delegates/TObjectPtr?application_version=5.5">TObjectPtr</a>< 
+<a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/BlueprintAPI/Actor?application_version=5.5">AActor</a>></td>
+    <td>CameraLockTarget</td>
+    <td><a href="">VisibleAnywhere</a>,<br> 
+<a href="">BlueprintReadWrite</a>,<br> 
+<a href="">Category</a> = "GAS | Target Locking Task"</td>
+    <td>The target we want to keep in the center of the camera.</td>
+  </tr>
+  <tr>
+    <td>AActor*</td>
+    <td>TargetLockVisualizeActor</td>
+    <td><a href="">BlueprintReadWrite</a>,<br> 
+<a href="">EditAnywhere</a>,<br> 
+<a href="">Category</a> = "Ability | Target Lock"</td>
+    <td>The spawned actor that may get spawned as a visual guideline for what target is currently targeted</td>
+  </tr>
+</table>
+
+## Methods
+
+<table>
+  <tr>
+    <th>Type</th>
+    <th>Name</th>
+    <th>UFUNCTION</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>public<br> static<br> UGASTask_TargetLock*</td>
+    <td>StartTargetLock(<br>
+        UGameplayAbility* OwningAbility,<br>
+        FName TaskInstanceName,<br>
+        FStruct_TargetLockData TaskData,<br>
+        AActor* OptionalOwningActor = nullptr,<br>
+        UCameraComponent* OptionalCamera= nullptr) </td>
+    <td>
+BlueprintCallable,<br> 
+Category = "Ability|Tasks",<br> 
+meta = (<br>
+HidePin = "OwningAbility",<br>
+DefaultToSelf = "OwningAbility",<br> 
+BlueprintInternalUseOnly = "True")</td>
+    <td>Static creation of task</td>
+  </tr>
+  <tr>
+    <td>protected<br> void</td>
+    <td>SetupTargetLock(<br>UCameraComponent* OptionalCam = nullptr,<br> AActor* OptionalOwner = nullptr)</td>
+    <td>-</td>
+    <td>Setup the data for the target lock. Tries to find the owning cam if "OptionalCam" is null. Uses the owner of the ability if "OptionalOwner" is null. Tries to find a target who is of type "Configuration.LockableClass".</td>
+  </tr>
+  <tr>
+    <td>protected<br> void</td>
+    <td>LerpTargetLocked(<br>double DeltaTime)</td>
+    <td>-</td>
+    <td>Rotates the camera towards the required rotation. Uses DeltaTime for smoothness.</td>
+  </tr>
+  <tr>
+    <td>protected <br>bool</td>
+    <td>IsLockingOnTarget()</td>
+    <td>BlueprintCallable,<br> Category = "GAS | Target Locking Task"</td>
+    <td>Returns true if locking onto a target</td>
+  </tr>
+</table>
