@@ -5,7 +5,7 @@ UCLASS Specifier: <a href="https://benui.ca/unreal/uclass/#blueprintable">Bluepr
 <a href="https://benui.ca/unreal/uclass/#blueprinttype">BlueprintType</a>, 
 <a href="https://benui.ca/unreal/uproperty/#category">Category</a>="GAS|Tasks" <br>
 
-A parent class for ability tasks that should implement the dynamic multicast of FOnTasEndedSignature to bind to as well as implementing the StopTask method.
+A parent class for ability tasks that should implement the dynamic multicast of FOnTaskEndedSignature to bind to as well as implementing the StopTask method.
 
 <a href=""></a>
 
